@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Morning Wire — About &amp; Sourcing</title>
+<style>
+  :root{
+    --black:#1A1A1A;
+    --cream:#F2EDE1;
+    --red:#B02A2A;
+    --ink:#3A3530;
+    --hairline: rgba(26,26,26,0.16);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:var(--cream);
+    color:var(--black);
+    font-family: Georgia, 'Liberation Serif', 'Times New Roman', serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:680px;margin:0 auto;padding:0 28px;}
+
+  /* Masthead */
+  header.masthead{padding-top:56px;}
+  .masthead-row{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:10px;}
+  .wordmark{font-size:34px;font-weight:700;letter-spacing:-0.5px;margin:0;}
+  nav.top-nav{font-family: Arial, 'Liberation Sans', Helvetica, sans-serif;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;}
+  nav.top-nav a{color:var(--black);text-decoration:none;margin-left:22px;}
+  nav.top-nav a:first-child{margin-left:0;}
+  nav.top-nav a:hover{color:var(--red);}
+  .rule-double{margin-top:18px;border:none;border-top:3px solid var(--black);height:0;}
+  .rule-double::after{content:"";display:block;border-top:1px solid var(--black);margin-top:3px;}
+  .rule-thin{border:none;border-top:1px solid var(--hairline);margin:48px 0;}
+
+  /* Hero */
+  .hero{padding:56px 0 8px;}
+  .emblem{width:56px;height:56px;margin-bottom:22px;}
+  .eyebrow{font-family: Arial, 'Liberation Sans', Helvetica, sans-serif;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--red);margin:0 0 14px;}
+  h1{font-size:38px;line-height:1.15;margin:0 0 18px;letter-spacing:-0.3px;}
+  .lede{font-size:18px;color:var(--ink);margin:0;max-width:56ch;}
+
+  /* Sections */
+  section{padding:8px 0 40px;}
+  h2.section-title{font-size:22px;margin:0 0 16px;}
+  p{color:var(--ink);font-size:16.5px;margin:0 0 16px;}
+  ul.policy{margin:0;padding:0;list-style:none;}
+  ul.policy li{position:relative;padding-left:26px;margin-bottom:14px;color:var(--ink);font-size:16.5px;}
+  ul.policy li::before{content:"◆";position:absolute;left:0;top:2px;color:var(--red);font-size:11px;}
+
+  .tag{display:inline-block;font-family: Arial, 'Liberation Sans', Helvetica, sans-serif;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;border:1px solid var(--black);padding:4px 10px;margin-top:6px;}
+
+  .contact-box{border:1px solid var(--hairline);padding:24px;margin-top:8px;}
+  .contact-box a{color:var(--black);font-weight:700;}
+
+  /* Footer */
+  footer{padding:36px 0 60px;}
+  .footer-row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;
+    font-family: Arial, 'Liberation Sans', Helvetica, sans-serif;font-size:11px;letter-spacing:1.3px;text-transform:uppercase;color:var(--ink);}
+  .footer-row a{color:var(--ink);text-decoration:none;}
+  .footer-row a:hover{color:var(--red);}
+  .footer-center{color:var(--black);font-weight:700;}
+
+  @media (max-width:520px){
+    h1{font-size:30px;}
+    .wordmark{font-size:28px;}
+    nav.top-nav a{margin-left:14px;font-size:11px;}
+    .footer-row{flex-direction:column;text-align:center;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="masthead">
+    <div class="masthead-row">
+      <p class="wordmark">The Morning Wire</p>
+      <nav class="top-nav">
+        <a href="#about">About</a>
+        <a href="#sourcing">Sourcing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="rule-double"></div>
+  </header>
+
+  <section class="hero">
+    <svg class="emblem" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="100" cy="100" r="98" fill="#1A1A1A"/>
+      <polygon points="78,55 78,104 91,104 91,145 122,91 104,91 122,55" fill="#B02A2A"/>
+    </svg>
+    <p class="eyebrow">About this desk</p>
+    <h1>We curate. We don't originate.</h1>
+    <p class="lede">The Morning Wire distills reporting that is already public into short, sourced briefings. We are not a wire service, a newsroom, or a witness to the events we cover — every post traces back to established reporting, and we say so.</p>
+  </section>
+
+  <hr class="rule-thin">
+
+  <section id="about">
+    <p class="eyebrow">Who's behind this</p>
+    <h2 class="section-title">An independent account, not an outlet</h2>
+    <p>The Morning Wire is run independently and is not affiliated with any wire service, publisher, or newsroom — including any organization with a similar name. The masthead format is a design choice, meant to present information clearly, not a claim of press credentials.</p>
+    <p>Posts summarize and visualize reporting already published elsewhere. Where a graphic can't fit full attribution, sources are always available on request.</p>
+  </section>
+
+  <hr class="rule-thin">
+
+  <section id="sourcing">
+    <p class="eyebrow">How we work</p>
+    <h2 class="section-title">Sourcing &amp; corrections</h2>
+    <ul class="policy">
+      <li>Every claim is checked against at least one primary or established outlet before it's posted.</li>
+      <li>Fast-moving stories are marked <strong>UNVERIFIED · FOR SOCIAL USE</strong> until independently confirmed.</li>
+      <li>Errors are corrected in the open — a follow-up post or an edited caption with a visible note, never a silent delete.</li>
+      <li>Disagree with how something was framed? Tell us — see contact below.</li>
+    </ul>
+  </section>
+
+  <hr class="rule-thin">
+
+  <section id="contact">
+    <p class="eyebrow">Get in touch</p>
+    <h2 class="section-title">Corrections, sourcing requests, tips</h2>
+    <div class="contact-box">
+      <p style="margin-bottom:8px;">Email — <a href="mailto:[email protected]">[email protected]</a></p>
+      <p style="margin-bottom:0;">Instagram — <a href="https://instagram.com/themorningwiredaily" style="font-weight:700;">@themorningwiredaily</a></p>
+    </div>
+  </section>
+
+  <footer>
+    <hr class="rule-thin" style="margin-top:0;">
+    <div class="footer-row">
+      <span>Est. 2026</span>
+      <span class="footer-center">◆ The Morning Wire ◆</span>
+      <a href="https://instagram.com/themorningwiredaily">Instagram ↗</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
